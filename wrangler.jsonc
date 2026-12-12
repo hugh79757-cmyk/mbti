@@ -1,0 +1,15 @@
+{
+  "name": "mbti",
+  "compatibility_date": "2026-08-20",
+  "assets": {
+    "directory": "./public"
+  },
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "mbti.aikorea24.kr",
+      "custom_domain": true
+    }
+  ],
+  "account_id": "7eb1b8cd178de269758ec94b2e03330b"
+}

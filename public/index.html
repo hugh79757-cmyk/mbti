@@ -1,0 +1,1131 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="naver-site-verification" content="4e3475e91d114a0ebe87f2795c2773f74c2150a7" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<link rel="icon" href="/favicon.ico" sizes="32x32"/>
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16"/>
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/manifest.json"/>
+<meta name="theme-color" content="#a78bfa"/>
+<title>4초 MBTI — 너는 몇 초 만에 알아낼까?</title>
+<meta name="description" content="4초 만에 끝나는 초간단 MBTI 성격 테스트입니다. 12개의 질문으로 나의 성격 유형을 알아보고 궁합과 결과 카드를 확인하세요.">
+<meta id="og-title" property="og:title" content="4초 MBTI — 너는 몇 초 만에 알아낼까?"/>
+<meta id="og-desc" property="og:description" content="문제 풀 필요 없어. 아는 성격 고르기만 하면 끝! 4초 만에 끝나는 MBTI 검사."/>
+<meta id="og-image" property="og:image" content="https://mbti.aikorea24.kr/og.png"/>
+<meta id="tw-title" name="twitter:title" content="4초 MBTI — 너는 몇 초 만에 알아낼까?"/>
+<meta id="tw-desc" name="twitter:description" content="문제 풀 필요 없어. 아는 성격 고르기만 하면 끝!"/>
+<link rel="canonical" href="https://mbti.aikorea24.kr/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mbti.aikorea24.kr/">
+<meta property="og:title" content="4초 MBTI — 너는 몇 초 만에 알아낼까?">
+<meta property="og:description" content="4초 만에 끝나는 초간단 MBTI 성격 테스트입니다. 12개의 질문으로 나의 성격 유형을 알아보고 궁합과 결과 카드를 확인하세요.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mbti.aikorea24.kr/og.png">
+
+<meta id="og-url" property="og:url" content="https://mbti.aikorea24.kr/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="4초 MBTI"/>
+<meta property="og:locale" content="ko_KR"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<!-- Cloudflare Web Analytics: 토큰 발급 후 아래 주석 해제
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "여기에_토큰"}'></script>
+-->
+
+<!-- Consent Mode v2 기본값 — 반드시 gtag.js 로드보다 먼저 실행 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied'
+  });
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1Q1YN9KK8X"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-1Q1YN9KK8X');
+</script>
+
+<!-- Google AdSense (aikorea24 계열: ca-pub-5938862195544185) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5938862195544185"
+     crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@noonnu/cafe24-ssurround@0.1.0/index.css"/>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+
+:root{
+  --purple:#A78BFA; --blue:#60A5FA; --pink:#F9A8D4; --green:#6EE7B7;
+  --ink:#2D2A32; --cream:#FFF8F0; --card:#FFFFFF;
+  --r:22px; --shadow:0 10px 30px rgba(45,42,50,.10), 0 2px 6px rgba(45,42,50,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{
+  font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;
+  background:var(--cream); color:var(--ink);
+  overflow-x:hidden; min-height:100dvh;
+}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+/* ── 배경 블롭: 선택된 축 색이 배경에 스며듦 ── */
+.blob{position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(70px);opacity:0;transition:opacity .9s ease;pointer-events:none;z-index:0}
+.blob.purple{background:var(--purple);top:-25vmax;left:-20vmax}
+.blob.blue{background:var(--blue);top:-25vmax;right:-20vmax}
+.blob.pink{background:var(--pink);bottom:-28vmax;left:-15vmax}
+.blob.green{background:var(--green);bottom:-28vmax;right:-15vmax}
+.blob.on{opacity:.32}
+
+#app{position:relative;z-index:1;max-width:430px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 18px max(28px,env(safe-area-inset-bottom));min-height:100dvh;display:flex;flex-direction:column}
+.screen{display:none;flex-direction:column;flex:1}
+.screen.show{display:flex;animation:screenIn .35s ease}
+@keyframes screenIn{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
+
+/* ── 헤더 ── */
+header{text-align:center;padding:10px 0 4px}
+.logo{font-family:'Cafe24Ssurround';font-size:clamp(26px,7vw,34px);letter-spacing:-.5px}
+.logo em{font-style:normal;background:linear-gradient(120deg,var(--purple),var(--pink) 55%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin-top:6px;font-size:14px;color:#8A8590;font-weight:500}
+.dots{display:flex;gap:8px;justify-content:center;margin:14px 0 4px}
+.dot{width:26px;height:8px;border-radius:99px;background:#EDE7E0;transition:all .4s cubic-bezier(.34,1.56,.64,1)}
+.dot.done{transform:scaleY(1.35)}
+.dot.done[data-c="purple"]{background:var(--purple)} .dot.done[data-c="blue"]{background:var(--blue)}
+.dot.done[data-c="pink"]{background:var(--pink)} .dot.done[data-c="green"]{background:var(--green)}
+
+/* ── Phase 1 축 카드 ── */
+.cards{display:flex;flex-direction:column;gap:13px;margin-top:12px}
+.axis-card{
+  position:relative;background:var(--card);border-radius:var(--r);padding:16px 16px 14px;
+  box-shadow:var(--shadow);transition:transform .3s,border-color .3s;border:2.5px solid transparent;
+}
+.axis-card:nth-child(odd){transform:rotate(-.7deg)}
+.axis-card:nth-child(even){transform:rotate(.6deg)}
+.axis-card.picked{border-color:var(--ac);transform:rotate(0)}
+.axis-card.flipping{animation:flipIn .38s ease}
+@keyframes flipIn{from{transform:rotateY(80deg);opacity:0}to{transform:rotateY(0);opacity:1}}
+.axis-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:11px}
+.axis-name{font-weight:700;font-size:15px}
+.axis-q{font-size:12px;color:#B0AAB5;font-weight:600}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.choice{
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+  border:2px solid #F0EBE5;border-radius:17px;padding:11px 6px 9px;
+  transition:border-color .25s,background .25s,transform .12s;
+}
+.choice .big{font-family:'Cafe24Ssurround';font-size:27px;line-height:1}
+.choice .mini{font-size:11.5px;color:#9A94A0;font-weight:500;text-align:center;line-height:1.35}
+.choice:active{transform:scale(.94)}
+.choice.sel{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 12%,white)}
+.choice.sel .big{color:var(--ac);animation:stamp .45s cubic-bezier(.34,1.8,.5,1)}
+@keyframes stamp{0%{transform:scale(1.7) rotate(-14deg);opacity:.3}100%{transform:scale(1) rotate(0);opacity:1}}
+.unsure{
+  margin:9px auto 0;display:block;font-size:12px;font-weight:600;color:#B0AAB5;
+  padding:5px 14px;border-radius:99px;transition:color .2s;
+}
+.unsure:hover,.unsure:active{color:var(--ink)}
+.unsure.queued{background:color-mix(in srgb,var(--ac) 14%,white);color:var(--ac)}
+
+/* ── Phase 2 질문 ── */
+.q-card{
+  position:relative;background:var(--card);border-radius:26px;padding:30px 22px 24px;
+  box-shadow:var(--shadow);margin-top:26px;text-align:center;
+  border:2.5px solid transparent;
+}
+.q-axis{display:inline-block;font-family:'Cafe24Ssurround';font-size:15px;color:#fff;background:var(--ac);padding:5px 16px;border-radius:99px;margin-bottom:14px}
+.q-text{font-size:21px;font-weight:800;line-height:1.4;margin-bottom:20px}
+.q-opts{display:flex;flex-direction:column;gap:10px}
+.q-opt{
+  border:2px solid #F0EBE5;border-radius:16px;padding:14px;font-size:15px;font-weight:700;
+  display:flex;align-items:center;gap:10px;transition:border-color .2s,background .2s,transform .12s;
+}
+.q-opt b{font-family:'Cafe24Ssurround';font-size:20px;color:var(--ac)}
+.q-opt:active{transform:scale(.97)}
+.q-opt:hover{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 8%,white)}
+.q-hint{margin-top:14px;font-size:12px;color:#B0AAB5}
+.q-count{margin:18px 0 0;font-size:13px;color:#B0AAB5;font-weight:600;text-align:center}
+
+/* ── Phase 3 결과 ── */
+.result-wrap{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding-top:6px}
+.result-card{
+  width:min(88vw,340px);aspect-ratio:9/14.2;border-radius:30px;padding:26px 20px 22px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  box-shadow:0 20px 50px rgba(45,42,50,.16);position:relative;overflow:hidden;text-align:center;color:#fff;
+}
+.result-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 25% 15%,rgba(255,255,255,.35),transparent 55%)}
+.char-img{width:44%;max-width:150px;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.18));animation:charIn .5s cubic-bezier(.34,1.56,.64,1) both .45s}
+.char-fallback{width:40%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;font-size:54px;animation:charIn .5s cubic-bezier(.34,1.56,.64,1) both .45s}
+@keyframes charIn{from{transform:scale(0) rotate(-20deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.letters{display:flex;gap:5px;position:relative;z-index:1}
+.letters span{font-family:'Cafe24Ssurround';font-size:52px;line-height:1;text-shadow:0 3px 0 rgba(0,0,0,.08);animation:popL .45s cubic-bezier(.34,1.9,.5,1) both}
+@keyframes popL{from{transform:scale(0) translateY(-18px)}to{transform:scale(1) translateY(0)}}
+.nickname{font-family:'Cafe24Ssurround';font-size:23px;z-index:1;animation:fadeUp .4s ease both .75s}
+.tagline{font-size:14.5px;font-weight:600;line-height:1.45;z-index:1;opacity:.95;animation:fadeUp .4s ease both .9s;word-break:keep-all}
+.time-badge{z-index:1;background:rgba(255,255,255,.92);color:var(--ink);font-weight:800;font-size:13px;padding:6px 15px;border-radius:99px;animation:bounceIn .5s cubic-bezier(.34,1.8,.5,1) both 1.05s}
+@keyframes bounceIn{from{transform:scale(0)}60%{transform:scale(1.15)}to{transform:scale(1)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.confetti{position:absolute;top:-12px;width:9px;height:9px;border-radius:2px;z-index:2;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115%) rotate(var(--spin)) ;opacity:.7}}
+
+.share-row{display:flex;gap:10px;width:min(88vw,340px);position:relative;z-index:1;align-items:center}
+.share-row+.share-row{margin-top:10px}
+.share-btn{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
+  padding:13px 8px;border-radius:16px;font-size:14px;font-weight:800;
+  background:var(--ink);color:#fff;transition:transform .12s;box-shadow:0 6px 16px rgba(45,42,50,.22);
+}
+.share-btn:active{transform:scale(.95)}
+/* 크레용 버튼: 이미지 자체가 버튼 — 첫화면 카드처럼 삐뚤 */
+.crayon-btn{flex:1;background:none;border:none;padding:0;transition:transform .15s, filter .15s;filter:drop-shadow(0 4px 10px rgba(45,42,50,.12));-webkit-tap-highlight-color:transparent}
+.crayon-btn img{width:100%;height:auto;display:block;pointer-events:none}
+.crayon-btn:active{transform:scale(.96) rotate(0deg)!important}
+.crayon-btn:hover{filter:drop-shadow(0 6px 14px rgba(45,42,50,.18))}
+.share-row .crayon-btn:nth-child(1){transform:rotate(-1.2deg)}
+.share-row .crayon-btn:nth-child(2){transform:rotate(.9deg)}
+.share-row .crayon-btn:nth-child(3){transform:rotate(-.7deg)}
+.share-row+.share-row .crayon-btn:nth-child(1){transform:rotate(.8deg)}
+.share-row+.share-row .crayon-btn:nth-child(2){transform:rotate(-1deg)}
+.share-row+.share-row .crayon-btn:nth-child(3){transform:rotate(.6deg)}
+/* 레거시 img-btn 호환 유지 (미사용) */
+.share-btn.img-btn{padding:10px;background:var(--ink);border-radius:16px}
+.share-btn.img-btn img{width:48px;height:48px;pointer-events:none}
+.share-btn.img-btn.x{background:#000}
+.share-btn.img-btn.link{background:#fff;border:2px solid #EAE4DD;box-shadow:none}
+.share-btn.img-btn.kakao{background:#FEE500;box-shadow:0 6px 16px rgba(190,160,0,.18)}
+.share-btn.img-btn.threads{background:#000}
+.restart{font-size:13.5px;font-weight:700;color:#9A94A0;padding:8px 18px;border-radius:99px;transition:color .2s}
+.restart:hover{color:var(--ink)}
+.ad-slot{width:min(88vw,340px);min-height:90px;margin-top:6px}
+.foot-note{text-align:center;font-size:11px;color:#C4BEC8}
+.foot-note a{color:inherit;text-decoration:none;border-bottom:1px solid #E7E1DA}
+
+/* ── 동의 배너 ── */
+#consentBar{
+  position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:90;
+  width:min(100%,430px);display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:#fff;border-top:1px solid #EDE7E0;box-shadow:0 -6px 20px rgba(45,42,50,.08);
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));font-size:12px;color:#8A8590;
+}
+#consentBar .c-text a{color:inherit;text-decoration:underline}
+#consentBar .c-btns{display:flex;gap:6px;flex-shrink:0}
+#consentBar button{font-size:12px;font-weight:700;padding:7px 13px;border-radius:99px;border:2px solid #EDE7E0;color:#8A8590}
+#consentBar #cAllow{background:var(--ink);border-color:var(--ink);color:#fff}
+.hero-tag{position:absolute;top:12px;left:14px;background:rgba(255,255,255,.9);color:var(--ink);font-size:11px;font-weight:800;padding:4px 11px;border-radius:99px;z-index:1}
+
+/* ── 바이럴 루프 (from·비교) ── */
+.friend-badge{display:inline-block;margin-top:12px;font-size:13px;font-weight:800;color:#fff;background:#8B5CF6;padding:7px 16px;border-radius:99px;animation:fadeUp .35s ease both}
+.preset-cta{
+  display:flex;flex-direction:column;align-items:center;gap:3px;width:min(88vw,340px);
+  padding:17px 12px 14px;border-radius:18px;text-decoration:none;text-align:center;color:#fff;
+  background:linear-gradient(120deg,#8B5CF6,#EC4899 55%,#3B82F6);
+  box-shadow:0 10px 26px rgba(139,92,246,.35);transition:transform .12s;
+  animation:bounceIn .5s cubic-bezier(.34,1.8,.5,1) both .3s;
+}
+.preset-cta:active{transform:scale(.96)}
+.preset-cta .pc-main{font-family:'Cafe24Ssurround';font-size:19px}
+.preset-cta .pc-sub{font-size:12px;font-weight:600;opacity:.92}
+.friend-compare{
+  width:min(88vw,340px);background:var(--card);border-radius:20px;
+  padding:15px 17px;box-shadow:var(--shadow);text-align:center;
+}
+.fc-title{font-family:'Cafe24Ssurround';font-size:18px;margin-bottom:7px}
+.fc-line{font-size:13px;font-weight:600;color:#6E6875;line-height:1.55;word-break:keep-all}
+.fc-same{color:#10B981;font-weight:800}
+.fc-diff{color:#EC4899;font-weight:800}
+.compare-duo{display:flex;gap:10px;width:min(88vw,340px)}
+.cmp-type{
+  flex:1;border-radius:22px;padding:20px 8px 16px;display:flex;flex-direction:column;align-items:center;gap:8px;
+  color:#fff;text-align:center;box-shadow:0 16px 40px rgba(45,42,50,.15);position:relative;overflow:hidden;
+}
+.cmp-type::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 25% 15%,rgba(255,255,255,.35),transparent 55%)}
+.cmp-type .char-img{width:52%;max-width:110px;margin:0}
+.cmp-type .letters span{font-size:32px}
+.cmp-type .nickname{font-size:15px}
+.compare-axes{
+  width:min(88vw,340px);background:var(--card);border-radius:20px;
+  padding:14px 18px;box-shadow:var(--shadow);font-size:13px;font-weight:600;color:#6E6875;line-height:1.9;
+}
+.compare-axes b{color:var(--ink)}
+
+/* ── 궁합·콘텐츠 (Phase 2) ── */
+.chem-chip{display:inline-block;font-family:'Cafe24Ssurround';font-size:13px;color:#fff;background:#8B5CF6;padding:5px 14px;border-radius:99px;margin-bottom:8px}
+.chem-chip.g{background:#10B981}
+.chem-chip.o{background:#F59E0B}
+.chem-card{width:min(88vw,340px);background:var(--card);border-radius:20px;padding:15px 17px;box-shadow:var(--shadow)}
+.chem-one{font-family:'Cafe24Ssurround';font-size:16px;text-align:center;margin-bottom:10px;word-break:keep-all}
+.chem-row{margin-top:9px}
+.chem-row b{display:block;font-size:12px;font-weight:800;color:#8A8590;margin-bottom:2px}
+.chem-row p{font-size:13px;font-weight:600;color:#4A4550;line-height:1.55;word-break:keep-all}
+.disclaimer{text-align:center;font-size:11px;color:#C4BEC8;margin-top:2px;word-break:keep-all}
+.top3-sec,.meme-sec{width:min(88vw,340px);background:var(--card);border-radius:20px;padding:16px 17px;box-shadow:var(--shadow)}
+.sec-title{font-family:'Cafe24Ssurround';font-size:16px;margin-bottom:6px}
+.top3-item{display:flex;align-items:flex-start;gap:11px;padding:9px 0;border-top:1px dashed #EFEAE3}
+.top3-item:first-child{border-top:none}
+.top3-rank{flex-shrink:0;width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--purple),var(--pink));color:#fff;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.top3-code{font-family:'Cafe24Ssurround';font-size:14.5px}
+.top3-nick{font-size:11.5px;color:#8A8590;font-weight:600;margin-left:4px}
+.top3-why{font-size:11.5px;color:#6E6875;font-weight:500;line-height:1.45;margin-top:2px;word-break:keep-all}
+.meme-row{padding:9px 0;border-top:1px dashed #EFEAE3}
+.meme-row:first-child{border-top:none}
+.meme-q{font-size:12px;font-weight:800;color:#8A8590;margin-bottom:2px}
+.meme-a{font-size:13.5px;font-weight:600;line-height:1.55;word-break:keep-all}
+#btnMemeMore{display:block;margin:10px auto 0;font-size:12.5px;font-weight:700;color:#8B5CF6;padding:6px 16px;border-radius:99px;border:1.5px solid #E4DCFA}
+
+/* ── Phase 4 분포 바 ── */
+.dist-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+.dist-label{width:42px;font-family:'Cafe24Ssurround';font-size:13px;text-align:right}
+.dist-bar-wrap{flex:1;height:20px;background:#EDE7E0;border-radius:10px;overflow:hidden}
+.dist-bar{height:100%;border-radius:10px;transition:width .5s ease}
+.dist-count{width:70px;font-size:12px;color:#8A8590}
+.room-pick-btn{border:2px solid #F0EBE5;border-radius:12px;padding:8px;font-size:12px;font-weight:700;text-align:center;cursor:pointer;transition:border-color .2s}
+.room-pick-btn.sel{border-color:var(--purple);background:color-mix(in srgb,var(--purple) 12%,white)}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://mbti.aikorea24.kr/#website","url":"https://mbti.aikorea24.kr/","name":"4초 MBTI — 너는 몇 초 만에 알아낼까?","description":"4초 만에 끝나는 초간단 MBTI 성격 테스트입니다. 12개의 질문으로 나의 성격 유형을 알아보고 궁합과 결과 카드를 확인하세요.","inLanguage":"ko","publisher":{"@id":"https://mbti.aikorea24.kr/#organization"}},{"@type":"Organization","@id":"https://mbti.aikorea24.kr/#organization","name":"4초 MBTI","url":"https://mbti.aikorea24.kr/"}]}</script>
+</head>
+<body>
+<div class="blob purple"></div><div class="blob blue"></div><div class="blob pink"></div><div class="blob green"></div>
+
+<div id="app">
+  <!-- ═══ Phase 1 ═══ -->
+  <section class="screen show" id="scr-main">
+    <header>
+      <h1 class="logo">⚡ <em>4초 MBTI</em></h1>
+      <p class="sub">성격 이미 알지? 고르기만 하면 끝!</p>
+      <div class="dots">
+        <span class="dot" data-k="EI" data-c="purple"></span><span class="dot" data-k="SN" data-c="blue"></span>
+        <span class="dot" data-k="TF" data-c="pink"></span><span class="dot" data-k="JP" data-c="green"></span>
+      </div>
+    </header>
+    <div class="cards" id="cards"></div>
+    <p class="foot-note"><a href="/privacy/">개인정보처리방침</a></p>
+  </section>
+
+  <!-- ═══ Phase 2 ═══ -->
+  <section class="screen" id="scr-q">
+    <div class="q-card" id="qCard"></div>
+    <p class="q-count" id="qCount"></p>
+  </section>
+
+  <!-- ═══ Phase 3 ═══ -->
+  <section class="screen" id="scr-result">
+    <div class="result-wrap">
+      <div class="friend-compare" id="friendCompare" hidden></div>
+      <div class="result-card" id="resultCard">
+        <span class="hero-tag">✨ 나의 MBTI</span>
+        <img class="char-img" id="charImg" alt="" hidden/>
+        <div class="char-fallback" id="charFallback">🐣</div>
+        <div class="letters" id="letters"></div>
+        <div class="nickname" id="nickname"></div>
+        <p class="tagline" id="tagline"></p>
+        <span class="time-badge" id="timeBadge"></span>
+      </div>
+      <a class="preset-cta" id="presetCta" href="/" hidden>
+        <span class="pc-main">⚡ 나도 4초 만에 해보기</span>
+        <span class="pc-sub"></span>
+      </a>
+      <div class="share-row">
+        <button class="crayon-btn" id="btnSaveImg" aria-label="이미지 저장"><img src="/og/save_image_c.png" alt="이미지 저장" width="892" height="371"/></button>
+        <button class="crayon-btn" id="btnCopy" aria-label="링크 복사"><img src="/og/link_copy_c.png" alt="링크 복사" width="867" height="398"/></button>
+        <button class="crayon-btn" id="btnX" aria-label="X 공유"><img src="/og/share_x_c.png" alt="X 공유" width="617" height="624"/></button>
+      </div>
+      <div class="share-row">
+        <button class="crayon-btn" id="btnHome" aria-label="홈화면에 추가"><img src="/og/home_add_c.png" alt="홈화면에 추가" width="877" height="323"/></button>
+        <button class="crayon-btn" id="btnKakao" aria-label="카톡 공유"><img src="/og/share_kakao_c.png" alt="카톡 공유" width="824" height="323"/></button>
+        <button class="crayon-btn" id="btnThreads" aria-label="쓰레드"><img src="/og/share_threads_c.png" alt="쓰레드" width="877" height="323"/></button>
+      </div>
+      <button class="restart" id="btnRestart">↺ 다시 해볼까?</button>
+      <section class="top3-sec" id="top3Sec" hidden>
+        <h2 class="sec-title">💫 나와 잘 어울리는 유형 TOP 3</h2>
+        <div id="top3List"></div>
+        <p class="disclaimer" style="margin-top:8px">재미로 보는 참고 — 점수가 아니라 성향 조합이에요</p>
+      </section>
+      <section class="meme-sec" id="memeSec" hidden>
+        <h2 class="sec-title">🧩 이 유형은 원래 이래요</h2>
+        <div id="memeGrid"></div>
+        <button id="btnMemeMore">더 보기 ▾</button>
+      </section>
+      <div class="ad-slot">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-5938862195544185"
+             data-ad-slot="3092365445"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+      </div>
+      <p class="foot-note"><a href="/privacy">개인정보처리방침</a></p>
+    </div>
+  </section>
+
+  <!-- ═══ Phase 3-비교 (/compare/:A/:B 딥링크) ═══ -->
+  <section class="screen" id="scr-compare">
+    <div class="result-wrap">
+      <header style="padding-bottom:2px">
+        
+        <p class="fc-line" id="cmpSummary"></p>
+      </header>
+      <div class="compare-duo" id="cmpDuo"></div>
+      <div class="compare-axes" id="cmpAxes"></div>
+      <div class="chem-card" id="chemCard">
+        <span class="chem-chip" id="chemChip"></span>
+        <p class="chem-one" id="chemOne"></p>
+        <div class="chem-row"><b>잘 맞는 부분</b><p id="chemGood"></p></div>
+        <div class="chem-row"><b>부딪힐 수 있는 부분</b><p id="chemFriction"></p></div>
+        <div class="chem-row"><b>서로에게 필요한 팁</b><p id="chemTip"></p></div>
+      </div>
+      <p class="disclaimer">재미로 보는 성향 비교이며 공식 MBTI® 궁합 검사가 아닙니다</p>
+      <button class="crayon-btn" id="btnSaveImgCmp" style="width:min(88vw,340px);transform:rotate(-.8deg)" aria-label="이미지 저장"><img src="/og/save_image_c.png" alt="이미지 저장" width="892" height="371"/></button>
+      <a class="preset-cta" id="cmpCta" href="/">
+        <span class="pc-main">나도 궁합 보러 가기</span>
+        <span class="pc-sub">4초면 끝! 내 결과도 바로 확인 ⚡</span>
+      </a>
+      <p class="foot-note"><a href="/privacy/">개인정보처리방침</a></p>
+    </div>
+  </section>
+
+  <!-- ═══ Phase 4: 단체방 MBTI 분포 ═══ -->
+  <section class="screen" id="scr-room">
+    <div class="result-wrap">
+      <header>
+        
+        <p class="fc-line" id="roomSummary"></p>
+      </header>
+      <div id="roomDist"></div>
+      <div id="roomPick" style="width:min(88vw,340px);background:var(--card);border-radius:20px;padding:16px 17px;box-shadow:var(--shadow)">
+        <p style="font-size:14px;font-weight:700;margin-bottom:10px">나의 MBTI 선택</p>
+        <div id="roomTypeGrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px"></div>
+      </div>
+      <a class="preset-cta" id="roomShare" href="/" hidden>
+        <span class="pc-main">우리 단톡방 MBTI 분포 만들어보자. 4초면 참여 완료 ⚡</span>
+      </a>
+      <p class="foot-note"><a href="/privacy/">개인정보처리방침</a></p>
+    </div>
+  </section>
+</div>
+
+<!-- 동의 배너: 기본 denied, 선택 저장 후 Consent Mode update -->
+<div id="consentBar" hidden role="dialog" aria-label="쿠키 동의">
+  <span class="c-text">통계(GA4)·광고(AdSense) 쿠키를 사용해요. <a href="/privacy/">자세히</a></span>
+  <span class="c-btns">
+    <button id="cDeny">거부</button>
+    <button id="cAllow">모두 허용</button>
+  </span>
+</div>
+
+<script type="module">
+import { TYPES, QUESTIONS } from '/data/types.js';
+import { PAIRS, BEST, pairKey } from '/data/pairs.js';
+import { MEMES, MEME_FIELDS } from '/data/memes.js';
+
+const AXES = [
+  { key:'EI', a:'E', b:'I', c:'purple', hex:'#A78BFA', deep:'#8B5CF6',
+    la:'사람들이랑 있으면 에너지 충전', lb:'혼자 있어야 충전', name:'에너지 방향' },
+  { key:'SN', a:'S', b:'N', c:'blue', hex:'#60A5FA', deep:'#3B82F6',
+    la:'눈앞의 현실·디테일', lb:'가능성·상상력', name:'정보 스타일' },
+  { key:'TF', a:'T', b:'F', c:'pink', hex:'#F472B6', deep:'#EC4899',
+    la:'논리·공정함 우선', lb:'사람·감정 우선', name:'판단 기준' },
+  { key:'JP', a:'J', b:'P', c:'green', hex:'#34D399', deep:'#10B981',
+    la:'계획대로 딱딱', lb:'유연하게 흘러가기', name:'살림 스타일' },
+];
+const KAKAO_JS_KEY = '656e30080104812e458d49cd31f5687a'; // 카카오 개발자 콘솔 JS 키 넣으면 '카톡 공유' 버튼 자동 활성화
+
+const $ = s => document.querySelector(s);
+const state = {};
+AXES.forEach(x => state[x.key] = null);
+let pendingQ = [];       // Phase 2로 넘어간 축들
+let t0 = null;           // 첫 탭 시각
+let completionSec = null; // 완료 시 소요 시간 (결과 표시 시 1회 저장)
+let resultShownByLink = false;
+let friendType = null;   // ?from=TYPE 으로 들어온 친구 타입
+
+/* ── Phase 1 렌더 ── */
+function renderCards(){
+  $('#cards').innerHTML = AXES.map(x => `
+    <div class="axis-card ${state[x.key] ? 'picked' : ''}" data-axis="${x.key}" style="--ac:${x.deep}">
+      <div class="axis-head"><span class="axis-name">${x.name}</span><span class="axis-q">${x.a} vs ${x.b}</span></div>
+      <div class="choices">
+        <button class="choice ${state[x.key]===x.a?'sel':''}" data-letter="${x.a}">
+          <span class="big">${x.a}</span><span class="mini">${x.la}</span></button>
+        <button class="choice ${state[x.key]===x.b?'sel':''}" data-letter="${x.b}">
+          <span class="big">${x.b}</span><span class="mini">${x.lb}</span></button>
+      </div>
+      <button class="unsure ${pendingQ.includes(x.key) ? 'queued' : ''}" data-un="${x.key}">${pendingQ.includes(x.key) ? '질문으로 넘길게 👌' : state[x.key] ? '' : '잘 모르겠어 🤔'}</button>
+    </div>`).join('');
+}
+
+$('#cards').addEventListener('click', e => {
+  const ch = e.target.closest('.choice');
+  const un = e.target.closest('.unsure');
+  if (!t0 && (ch || un)){
+    t0 = performance.now();
+    track('quiz_first_choice', { locale: document.documentElement.lang || 'ko' });
+  }
+  if (ch){
+    const card = ch.closest('.axis-card');
+    pick(card.dataset.axis, ch.dataset.letter, card);
+  } else if (un){
+    const key = un.dataset.un;
+    if (state[key] || pendingQ.includes(key)) return;
+    pendingQ.push(key);
+    const card = document.querySelector(`[data-axis="${key}"]`);
+    card.classList.add('flipping');
+    setTimeout(() => {
+      state[key] = null;
+      refresh();
+      maybePhase2();
+    }, 200);
+  }
+});
+
+function pick(key, letter, card){
+  if (pendingQ.includes(key)) return;   // 모름 처리한 축은 Phase2에서 확정
+  state[key] = letter;
+  const x = AXES.find(a => a.key === key);
+  document.querySelector(`.dot[data-k="${key}"]`).classList.add('done');
+  document.body.querySelector(`.blob.${x.c}`).classList.add('on');
+  card.classList.add('picked');
+  card.querySelectorAll('.choice').forEach(b => b.classList.toggle('sel', b.dataset.letter === letter));
+  if (AXES.every(a => state[a.key])) setTimeout(showResult, 450);
+  else if (allResolved()) maybePhase2();   // 잘모르겠어 축 존재 → 마지막 선택 시 Phase2 열기
+}
+
+function refresh(){ renderCards(); syncDots(); }
+function syncDots(){
+  AXES.forEach(x => {
+    const d = document.querySelector(`.dot[data-k="${x.key}"]`);
+    d.classList.toggle('done', !!state[x.key]);
+    if (state[x.key]) document.body.querySelector(`.blob.${x.c}`).classList.add('on');
+  });
+}
+
+function allResolved(){
+  return AXES.every(a => state[a.key] || pendingQ.includes(a.key));
+}
+
+/* ── Phase 2 ── */
+function maybePhase2(){
+  if (!allResolved()) return;
+  if (pendingQ.length === 0) return;    // 전부 직접 선택 → showResult 경로
+  show('#scr-q'); askNext();
+}
+
+function show(id){
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('show'));
+  $(id).classList.add('show');
+}
+
+function askNext(){
+  pendingQ = pendingQ.filter(k => !state[k]);
+  if (pendingQ.length === 0){ showResult(); return; }
+  const key = pendingQ[0];
+  const x = AXES.find(a => a.key === key);
+  const q = QUESTIONS[key];
+  $('#qCard').style.setProperty('--ac', x.deep);
+  $('#qCard').innerHTML = `
+    <span class="q-axis">${q.left.letter}? or ${q.right.letter}?</span>
+    <p class="q-text">${q.q}</p>
+    <div class="q-opts">
+      <button class="q-opt" data-l="${q.left.letter}"><b>${q.left.letter}</b>${q.left.label}</button>
+      <button class="q-opt" data-l="${q.right.letter}"><b>${q.right.letter}</b>${q.right.label}</button>
+    </div>
+    <p class="q-hint">이 중 하나면 그 축은 끝! 👌</p>`;
+  $('#qCount').textContent = `남은 질문 ${pendingQ.length}/4`;
+  $('#qCard').classList.remove('flipping'); void $('#qCard').offsetWidth;
+  $('#qCard').classList.add('flipping');
+}
+
+$('#qCard').addEventListener('click', e => {
+  const opt = e.target.closest('.q-opt');
+  if (!opt) return;
+  const key = pendingQ[0];
+  const letter = opt.dataset.l;
+  state[key] = letter;
+  const x = AXES.find(a => a.key === key);
+  document.body.querySelector(`.blob.${x.c}`).classList.add('on');
+  askNext();
+});
+
+/* ── Phase 3 결과 ── */
+function myType(){
+  return AXES.map(a => state[a.key]).join('');
+}
+
+function showResult(preset){
+  const code = preset || myType();
+  if (!TYPES[code]) return;
+  const t = TYPES[code];
+  const picked = AXES.filter(a => state[a.key]).map(a => a.hex);
+  while (picked.length < 4) picked.push(picked[picked.length - 1] || '#FFD6A5');
+  const grad = `linear-gradient(155deg, ${picked[0]}, ${picked[1]} 45%, ${picked[2]} 75%, ${picked[3]})`;
+  $('#resultCard').style.background = grad;
+
+  // 캐릭터 이미지 (PNG 없으면 이모지 폴백)
+  const img = $('#charImg'), fb = $('#charFallback');
+  img.src = `/char/${code.toLowerCase()}.webp`;
+  img.onload = () => { img.hidden = false; fb.style.display = 'none'; };
+  img.onerror = () => { img.hidden = true; fb.style.display = ''; };
+
+  $('#letters').innerHTML = [...code].map((ch,i) =>
+    `<span style="animation-delay:${i*0.13}s">${ch}</span>`).join('');
+  $('#nickname').textContent = t.nickname;
+  $('#tagline').textContent = `"나는 ${t.tagline}"`;
+
+  if (preset){
+    resultShownByLink = true;
+    $('#timeBadge').hidden = true;
+  } else {
+    const sec = t0 ? ((performance.now() - t0)/1000).toFixed(1) : '0.0';
+    completionSec = sec;
+    $('#timeBadge').hidden = false;
+    $('#timeBadge').textContent = `⏱ ${sec}초 만에 완성!`;
+  }
+
+  /* 바이럴 루프 분기 */
+  if (preset){
+    // 프리셋 방문자: 최대 CTA + 재시작 문구 교체
+    const cta = $('#presetCta');
+    cta.href = `/?from=${code}`;
+    cta.querySelector('.pc-sub').textContent = `${code}(${t.nickname})의 궁합이 궁금해? 따라와!`;
+    cta.hidden = false;
+    cta.addEventListener('click', () => track('preset_cta_click', { mbti_type: code }), { once: true });
+    $('#btnRestart').textContent = '⚡ 나도 해보기';
+  } else if (friendType && TYPES[friendType] && friendType !== code){
+    // 친구 링크로 완료한 사람: 비교 배너
+    renderFriendCompare(friendType, code);
+    once('compare_completed_evt', 'compare_completed', { ...evParams(), mbti_type: code, friend_type: friendType });
+  }
+
+  confetti();
+  show('#scr-result');
+  window.scrollTo(0,0);
+  pushAd();
+  renderTop3(code);
+  renderMemes(code);
+
+  // GA4: 완료·결과 표시 (결과 화면 실제 표시 시 1회)
+  const ep = evParams();
+  if (!preset && t0 != null) once('quiz_completed', 'quiz_completed', { ...ep });
+  once('result_view', 'result_view', { ...ep });
+}
+
+/* ── 애드센스 push: 화면 표시 + 레이아웃 반영(rAF) + 폭>0 확인 후 1회만 ── */
+let adPushed = false;
+function pushAd(){
+  const ins = document.querySelector('.adsbygoogle');
+  if (!ins || adPushed || ins.dataset.adPushed) return;
+  // 개발 환경(localhost)에서는 테스트 광고 요청만 — 프로덕션에는 속성 없음
+  if (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) ins.setAttribute('data-adtest','on');
+  requestAnimationFrame(() => {
+    if (adPushed || ins.dataset.adPushed) return;               // push-once 보호 (상태값 + dataset 이중)
+    if ((ins.getBoundingClientRect().width || 0) <= 0) return;  // 숨은 상태 fill 방지
+    try { (adsbygoogle = window.adsbygoogle || []).push({}); } catch {}   // 차단·no-fill 무시, 사용자 노출 없음
+    adPushed = true;
+    ins.dataset.adPushed = '1';
+  });
+}
+
+/* ── GA4 계측: gtag 미로드·차단과 무관하게 앱 동작 보장 ── */
+const trackedOnce = new Set();
+function track(name, params){
+  try { gtag('event', name, params || {}); } catch {}
+}
+function once(key, name, params){
+  if (trackedOnce.has(key)) return;
+  trackedOnce.add(key);
+  track(name, params);
+}
+function secsDirect(){
+  return (!resultShownByLink && completionSec != null) ? +completionSec : null;
+}
+function evParams(){
+  const p = { locale: document.documentElement.lang || 'ko', preset_result: resultShownByLink };
+  const code = myType() || window.__PRESET_TYPE__;
+  if (code) p.mbti_type = code;
+  if (friendType) p.friend_type = friendType;
+  const s = secsDirect();
+  if (s != null) p.completion_seconds = s;
+  return p;
+}
+const SHARE_EVENTS = { kakao:'kakao_share_click', native:'native_share_click', x:'x_share_click', threads:'threads_share_click', copy:'link_copy' };
+function sTrack(method){
+  const p = evParams(); p.share_method = method;
+  once('share_'+method, 'share_click', p);
+  once(method+'_evt', SHARE_EVENTS[method], p);
+}
+
+/* ── 이미지 생성 (Canvas) ── */
+async function makeResultImage(type){
+  await document.fonts.ready;
+  const W=1080, H=1920, cv=document.createElement('canvas');
+  cv.width=W; cv.height=H;
+  const ctx=cv.getContext('2d');
+  const grad=gradFor(type);
+  // 배경 그라데이션
+  const g=ctx.createLinearGradient(0,0,W,H);
+  const cols=grad.match(/#[0-9A-Fa-f]{6}/g)||['#A78BFA','#60A5FA','#F9A8D4','#6EE7B7'];
+  cols.forEach((c,i)=>g.addColorStop(i/(cols.length-1),c));
+  ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  // 반투명 오버레이
+  ctx.fillStyle='rgba(255,255,255,0.10)'; ctx.fillRect(0,0,W,H);
+  // 캐릭터 이미지
+  const imgSrc=`/char/${type.toLowerCase()}.webp`;
+  try{
+    const img=new Image();
+    await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=imgSrc});
+    const sz=420; ctx.drawImage(img,(W-sz)/2,280,sz,sz);
+  } catch{ ctx.font='120px serif'; ctx.textAlign='center'; ctx.fillStyle='#fff'; ctx.fillText('🐣',W/2,500); }
+  // 4글자 대형 타입
+  ctx.font='bold 140px Cafe24Ssurround, sans-serif'; ctx.textAlign='center'; ctx.fillStyle='#fff';
+  ctx.shadowColor='rgba(0,0,0,0.18)'; ctx.shadowOffsetY=6; ctx.shadowBlur=0;
+  [...type].forEach((ch,i)=>{ ctx.fillText(ch,W/2,820+i*0); });
+  ctx.shadowColor='transparent';
+  // 타입 전체
+  ctx.font='bold 110px Cafe24Ssurround, sans-serif'; ctx.fillText(type,W/2,820);
+  // 닉네임
+  const t=TYPES[type];
+  ctx.font='bold 56px Cafe24Ssurround, sans-serif'; ctx.fillText(t.nickname,W/2,920);
+  // 사이트명
+  ctx.font='bold 32px Pretendard, sans-serif'; ctx.fillStyle='rgba(255,255,255,0.8)';
+  ctx.fillText('4초 MBTI — mbti.aikorea24.kr',W/2,H-80);
+  return cv;
+}
+async function makeCompareImage(a,b){
+  await document.fonts.ready;
+  const W=1080, H=1080, cv=document.createElement('canvas');
+  cv.width=W; cv.height=H;
+  const ctx=cv.getContext('2d');
+  // 좌우 그라데이션 배경
+  const g=ctx.createLinearGradient(0,0,W,0);
+  const ca=gradFor(a).match(/#[0-9A-Fa-f]{6}/g)||['#A78BFA','#60A5FA'];
+  const cb=gradFor(b).match(/#[0-9A-Fa-f]{6}/g)||['#F9A8D4','#6EE7B7'];
+  g.addColorStop(0,ca[0]); g.addColorStop(0.45,ca[1]||ca[0]);
+  g.addColorStop(0.55,cb[0]); g.addColorStop(1,cb[1]||cb[0]);
+  ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='rgba(255,255,255,0.08)'; ctx.fillRect(0,0,W,H);
+  // 좌: A
+  const half=W/2;
+  const drawType=(code,cx)=>{
+    const imgSrc=`/char/${code.toLowerCase()}.webp`;
+    const img=new Image();
+    try{
+      img.src=imgSrc; // sync — already cached by <img> in DOM
+      ctx.drawImage(img,cx-160,180,320,320);
+    } catch{ ctx.font='80px serif'; ctx.textAlign='center'; ctx.fillStyle='#fff'; ctx.fillText('🐣',cx,360); }
+    ctx.font='bold 80px Cafe24Ssurround, sans-serif'; ctx.textAlign='center'; ctx.fillStyle='#fff';
+    ctx.shadowColor='rgba(0,0,0,0.15)'; ctx.shadowOffsetY=4;
+    ctx.fillText(code,cx,580);
+    ctx.shadowColor='transparent';
+    ctx.font='bold 40px Cafe24Ssurround, sans-serif';
+    ctx.fillText(TYPES[code].nickname,cx,640);
+  };
+  drawType(a,half/2);
+  // × 심볼
+  ctx.font='bold 100px sans-serif'; ctx.textAlign='center'; ctx.fillStyle='rgba(255,255,255,0.9)';
+  ctx.fillText('×',W/2,400);
+  drawType(b,half+half/2);
+  // 사이트명
+  ctx.font='bold 28px Pretendard, sans-serif'; ctx.fillStyle='rgba(255,255,255,0.7)';
+  ctx.fillText('4초 MBTI — mbti.aikorea24.kr',W/2,H-50);
+  return cv;
+}
+async function saveCanvas(cv, filename){
+  return new Promise(resolve=>{
+    cv.toBlob(async blob=>{
+      const file=new File([blob],filename,{type:'image/png'});
+      if (navigator.canShare && navigator.canShare({files:[file]})){
+        try{ await navigator.share({files:[file],title:filename}); resolve(true); return; } catch{}
+      }
+      const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+      a.download=filename; a.click(); URL.revokeObjectURL(a.href);
+      resolve(true);
+    },'image/png',0.92);
+  });
+}
+$('#btnSaveImg').addEventListener('click', async()=>{
+  const code=myType()||window.__PRESET_TYPE__;
+  if (!code) return;
+  track('result_image_download',{mbti_type:code});
+  const cv=await makeResultImage(code);
+  await saveCanvas(cv,`mbti_${code}.png`);
+  toast('이미지 저장 완료!');
+});
+$('#btnSaveImgCmp').addEventListener('click', async()=>{
+  const cmp=window.__PRESET_COMPARE__;
+  if (!cmp) return;
+  const a=cmp.a, b=cmp.b;
+  track('result_image_download',{mbti_type:a,friend_type:b});
+  const cv=await makeCompareImage(a,b);
+  await saveCanvas(cv,`mbti_${a}_vs_${b}.png`);
+  toast('비교 이미지 저장 완료!');
+});
+
+function confetti(){
+  const card = $('#resultCard');
+  const colors = ['#FFD93D','#FF6B9D','#6BCB77','#4D96FF','#C77DFF'];
+  for (let i = 0; i < 22; i++){
+    const c = document.createElement('i');
+    c.className = 'confetti';
+    c.style.cssText = `left:${Math.random()*96}%;background:${colors[i%5]};
+      animation-duration:${1.4+Math.random()*1.2}s;animation-delay:${0.5+Math.random()*0.9}s;
+      --spin:${Math.random()*720-360}deg;border-radius:${Math.random()>.5?'50%':'2px'}`;
+    card.appendChild(c);
+    setTimeout(() => c.remove(), 3500);
+  }
+}
+
+/* ── 친구 비교 (from 완료자 배너 + /compare/:A/:B 뷰) ── */
+function gradFor(code){
+  const p = [...code].map(ch => AXES.find(x => x.a === ch || x.b === ch).hex);
+  return `linear-gradient(155deg, ${p[0]}, ${p[1]} 45%, ${p[2]} 75%, ${p[3]})`;
+}
+function axisDiff(a, b){
+  const same = [], diff = [];
+  AXES.forEach((x, i) => (a[i] === b[i] ? same : diff).push(x));
+  return { same, diff };
+}
+function renderFriendCompare(f, me){
+  const { same, diff } = axisDiff(f, me);
+  $('#friendCompare').innerHTML = `
+    <div class="fc-title">${f} × ${me}</div>
+    <p class="fc-line"><span class="fc-same">같은 축 ${same.length}개</span> · <span class="fc-diff">다른 축 ${diff.length}개</span></p>
+    <p class="fc-line">${same.length
+      ? `${same.map(x => x.key).join('·')}은(는) 취향이 같아요!`
+      : '네 축이 전부 반대 — 극과 극 조합이에요 😆'}</p>`;
+  $('#friendCompare').hidden = false;
+}
+function showCompareView(a, b){
+  const ta = TYPES[a], tb = TYPES[b];
+  const { same, diff } = axisDiff(a, b);
+  $('#cmpSummary').innerHTML =
+    `<span class="fc-same">같은 축 ${same.length}개</span> · <span class="fc-diff">다른 축 ${diff.length}개</span>`;
+  $('#cmpDuo').innerHTML = [[a, ta], [b, tb]].map(([c, t]) => `
+    <div class="cmp-type" style="background:${gradFor(c)}">
+      <img class="char-img" src="/char/${c.toLowerCase()}.webp" alt="${c} 캐릭터" onerror="this.style.display='none'"/>
+      <div class="letters"><span>${c[0]}</span><span>${c[1]}</span><span>${c[2]}</span><span>${c[3]}</span></div>
+      <div class="nickname">${t.nickname}</div>
+    </div>`).join('');
+  $('#cmpAxes').innerHTML = AXES.map((x, i) =>
+    a[i] === b[i]
+      ? `<div><b>${x.name}</b>: 둘 다 ${a[i]} — 같아요 ✅</div>`
+      : `<div><b>${x.name}</b>: ${a[i]} vs ${b[i]} — 달라요 ⚡</div>`).join('');
+  renderChem(a, b);
+  $('#cmpCta').href = `/?from=${b}`;   // 재루프: B 타입을 친구로
+  once('compare_view_evt', 'compare_view', { mbti_type: a, friend_type: b });
+  show('#scr-compare');
+}
+
+/* ── 케미 상세 (커브레이션 PAIRS or 축 파생 폴백 — 허구 수치 없음) ── */
+const AXIS_FACT = {
+  EI: { same: '에너지 충전 방식이 같아서 리듬이 맞아요', diff: '한 명은 쉬고 한 명은 나가고 싶어 하는 밸런스예요' },
+  SN: { same: '정보를 보는 방식이 비슷해서 소통이 빨라요', diff: '한 명은 현실, 한 명은 가능성을 먼저 봐요' },
+  TF: { same: '판단 기준이 비슷해서 결정이 빨라요', diff: '논리파와 감성파의 온도차가 매력이자 포인트예요' },
+  JP: { same: '살림 스타일이 비슷해서 다툼이 적어요', diff: '계획형과 흐름형의 속도 차이를 겪게 될 조합이에요' },
+};
+function renderChem(a, b){
+  const rec = PAIRS[pairKey(a, b)];
+  const chip = $('#chemChip');
+  let one, good, friction, tip;
+  if (rec){
+    chip.textContent = rec.label;
+    chip.className = 'chem-chip' + (rec.label === '찰떡 케미' ? '' : rec.label === '성장형 케미' ? ' g' : ' o');
+    ({ one, good, friction, tip } = rec);
+  } else {
+    const { same, diff } = axisDiff(a, b);
+    chip.textContent = same.length >= 3 ? '닮은 케미' : diff.length >= 3 ? '반전 케미' : '균형 케미';
+    chip.className = 'chem-chip' + (same.length >= 3 ? ' g' : diff.length >= 3 ? ' o' : '');
+    one = same.length >= 3
+      ? `${same.map(x => x.name).join('·')}까지 같은, 닮아서 편한 조합`
+      : diff.length >= 3
+        ? `${diff.map(x => x.name).join('·')}에서 정반대인 반전 매력 조합`
+        : '절반은 닮고 절반은 다른 균형 조합';
+    good = same[0] ? AXIS_FACT[same[0].key].same : AXIS_FACT[diff[0].key].diff;
+    friction = diff[0] ? AXIS_FACT[diff[0].key].diff : '너무 비슷해서 역할이 겹칠 수 있어요';
+    tip = diff.length ? `다른 축(${diff.map(x => x.key).join('·')})에서 서로의 방식을 배워보기` : '역할을 나누면 시너지가 더 커져요';
+  }
+  $('#chemOne').textContent = one;
+  $('#chemGood').textContent = good;
+  $('#chemFriction').textContent = friction;
+  $('#chemTip').textContent = tip;
+}
+
+/* ── 결과 화면: TOP3 궁합 + 밈 콘텐츠 ── */
+function renderTop3(code){
+  const list = BEST[code];
+  if (!list) return;
+  $('#top3List').innerHTML = list.map((c, i) => {
+    const rec = PAIRS[pairKey(code, c)];
+    return `<div class="top3-item">
+      <span class="top3-rank">${i + 1}</span>
+      <div>
+        <span class="top3-code">${c}</span><span class="top3-nick">${TYPES[c].nickname}</span>
+        <p class="top3-why">${rec ? rec.one : ''}</p>
+      </div></div>`;
+  }).join('');
+  $('#top3Sec').hidden = false;
+  once('compatibility_view_evt', 'compatibility_view', { ...evParams(), mbti_type: code, match_count: list.length });
+}
+let memesOpen = false;
+function paintMemes(rows, open){
+  $('#memeGrid').innerHTML = rows.map(r =>
+    `<div class="meme-row"><div class="meme-q">${r.label}</div><div class="meme-a">${r.text}</div></div>`).join('');
+  $('#btnMemeMore').textContent = open ? '접기 ▴' : '더 보기 ▾';
+}
+function renderMemes(code){
+  const m = MEMES[code];
+  if (!m) return;
+  const rows = MEME_FIELDS.map(([k, label]) => ({ label, text: m[k] })).filter(r => r.text);
+  memesOpen = false;
+  paintMemes(rows.slice(0, 3), false);
+  $('#btnMemeMore').onclick = () => { memesOpen = !memesOpen; paintMemes(memesOpen ? rows : rows.slice(0, 3), memesOpen); };
+  $('#memeSec').hidden = false;
+}
+
+/* ── 공유 ── */
+function shareUrl(){ return `${location.origin}/result/${myType() || window.__PRESET_TYPE__}`; }
+function shareText(){
+  const code = myType() || window.__PRESET_TYPE__;
+  const sec = completionSec || '4';
+  return `나는 ${TYPES[code].nickname}(${code})! ${sec}초 만에 알아냈다고? ⚡ 너도 해봐 →`;
+}
+$('#btnX').addEventListener('click', () => {
+  sTrack('x');
+  window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText())}&url=${encodeURIComponent(shareUrl())}`,'_blank');
+});
+$('#btnThreads').addEventListener('click', () => {
+  sTrack('threads');
+  window.open(`https://www.threads.net/intent/post?text=${encodeURIComponent(shareText())}&url=${encodeURIComponent(shareUrl())}`,'_blank');
+});
+$('#btnHome').addEventListener('click', () => {
+  if (window.deferredPrompt){
+    window.deferredPrompt.prompt();
+    window.deferredPrompt = null;
+  } else {
+    toast('브라우저 메뉴 → "홈 화면에 추가"를 눌러줘!');
+  }
+});
+$('#btnCopy').addEventListener('click', async () => {
+  sTrack('copy');
+  await navigator.clipboard.writeText(shareUrl());
+  toast('링크 복사 완료!');
+});
+
+$('#btnRestart').addEventListener('click', () => {
+  once('restart_evt', 'restart_click', evParams());
+  location.href = '/';
+});
+
+function toast(msg){
+  const el = document.createElement('div');
+  el.textContent = msg;
+  el.style.cssText = 'position:fixed;bottom:32px;left:50%;transform:translateX(-50%);background:#2D2A32;color:#fff;font-size:13px;font-weight:700;padding:10px 20px;border-radius:99px;z-index:99;animation:fadeUp .3s ease';
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 1800);
+}
+
+// 카카오 SDK — 지연 로드 (첫 클릭 시에만 스크립트 삽입)
+let kakaoLoading = null;
+function loadKakao(){
+  if (window.Kakao && window.Kakao.isInitialized?.()) return Promise.resolve();
+  if (kakaoLoading) return kakaoLoading;
+  kakaoLoading = new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = 'https://t1.kakaocdn.net/kakao_js_sdk/2.7.2/kakao.min.js';
+    s.onload = () => { try { Kakao.init(KAKAO_JS_KEY); resolve(); } catch(e) { reject(e); } };
+    s.onerror = () => reject(new Error('kakao load failed'));
+    document.head.appendChild(s);
+  });
+  return kakaoLoading;
+}
+$('#btnKakao').addEventListener('click', async () => {
+  try {
+    await loadKakao();
+    sTrack('kakao');
+    const reqUrl = friendType ? `${location.origin}/compare/${friendType}/${myType() || window.__PRESET_TYPE__}` : shareUrl();
+    Kakao.Share.sendScrap({ requestUrl: reqUrl });
+    if (friendType) track('compare_share_click', { share_method: 'kakao', mbti_type: myType() || window.__PRESET_TYPE__, friend_type: friendType });
+  } catch { toast('카카오 공유 로드 실패 — 다시 시도해줘'); }
+});
+// btnKakao는 premisely 숨겨두고, Kakao JS 로드 성공 시에만 활성화
+
+/* ── 동의 (Consent Mode v2): 저장된 선택 복원, 없으면 배너 ──
+   주의: 이 자체 배너는 Google 인증 CMP가 아님. EEA·영국·스위스 서비스에는
+   Google 인증 CMP("개인정보 보호 및 메시지") 연결이 필요. window.mbtiSetConsent로 훅 제공. */
+const CONSENT_KEY = 'mbti_consent_v1';
+function applyConsent(v){
+  gtag('consent', 'update', {
+    'analytics_storage': v.analytics ? 'granted' : 'denied',
+    'ad_storage':        v.ads ? 'granted' : 'denied',
+    'ad_user_data':      v.ads ? 'granted' : 'denied',
+    'ad_personalization':v.ads ? 'granted' : 'denied',
+  });
+}
+function saveConsent(all){
+  const v = { analytics: all, ads: all };
+  try { localStorage.setItem(CONSENT_KEY, JSON.stringify(v)); } catch {}
+  applyConsent(v);
+  $('#consentBar').hidden = true;
+}
+window.mbtiSetConsent = all => saveConsent(!!all);   // 인증 CMP 연동용 훅
+let saved = null;
+try { saved = JSON.parse(localStorage.getItem(CONSENT_KEY) || 'null'); } catch {}
+if (saved && typeof saved.analytics === 'boolean') applyConsent(saved);
+else $('#consentBar').hidden = false;
+$('#cAllow').addEventListener('click', () => saveConsent(true));
+$('#cDeny').addEventListener('click', () => saveConsent(false));
+
+/* ── PWA 설치 프롬프트 캡처 ── */
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); window.deferredPrompt = e; });
+
+/* ── 부팅 ── */
+renderCards();
+
+// /compare/:A/:B 딥링크 — 비교 뷰 직접 렌더
+const cmp = window.__PRESET_COMPARE__;
+if (cmp && TYPES[cmp.a] && TYPES[cmp.b]){
+  showCompareView(cmp.a, cmp.b);
+} else if (!window.__PRESET_TYPE__){
+  // ?from=TYPE — 친구 결과에서 넘어온 참여자
+  const fromParam = new URLSearchParams(location.search).get('from');
+  if (fromParam){
+    const f = String(fromParam).toUpperCase();
+    if (TYPES[f]){
+      friendType = f;
+      const badge = document.createElement('div');
+      badge.className = 'friend-badge';
+      badge.textContent = `${f}와의 궁합이 궁금해? 🤔`;
+      $('.sub').after(badge);
+      track('compare_started', { friend_type: f });
+    }
+  }
+}
+
+if (window.__PRESET_TYPE__ && TYPES[window.__PRESET_TYPE__]){
+  // /result/:TYPE 딥링크 — 바로 결과 화면
+  AXES.forEach((a,i) => { state[a.key] = window.__PRESET_TYPE__[i]; });
+  syncDots();
+  showResult(window.__PRESET_TYPE__);
+}
+
+/* ── Phase 4: 단체방 MBTI 분포 ── */
+function getOrCreateParticipantId(){
+  let id = null;
+  try { id = localStorage.getItem('mbti_participant_id'); } catch {}
+  if (!id){ id = crypto.randomUUID(); try { localStorage.setItem('mbti_participant_id', id); } catch {} }
+  return id;
+}
+
+const ROOM_COLORS = ['#A78BFA','#60A5FA','#F472B6','#34D399','#FBBF24','#F87171','#818CF8','#22D3EE','#FB923C','#A3E635','#E879F9','#38BDF8','#FCA5A5','#86EFAC','#C4B5FD','#FDE68A'];
+
+async function initRoom(){
+  const roomId = window.__ROOM_ID__;
+  if (!roomId) return;
+  try {
+    const res = await fetch(`/api/rooms/${roomId}`);
+    if (!res.ok) { $('#roomSummary').textContent = '방을 찾을 수 없거나 만료되었어요'; return; }
+    const data = await res.json();
+    renderRoomDist(data);
+    renderRoomPick(roomId, data);
+    once('room_view_evt', 'room_view', { room_id: roomId, total: data.total });
+  } catch { $('#roomSummary').textContent = '방 정보를 불러오지 못했어요'; }
+}
+
+function renderRoomDist(data){
+  const total = data.total || 0;
+  let summary = `총 ${total}명 참여`;
+  if (total < 2) summary += ' — 2명 이상부터 재미있어요!';
+  else if (total < 5) summary += ' — 조금 더 모이면 재미있어요!';
+  $('#roomSummary').textContent = summary;
+
+  const allTypes = Object.keys(TYPES).sort();
+  const maxCount = Math.max(1, ...allTypes.map(t => data.types[t] || 0));
+  let distHtml = '';
+  for (const t of allTypes){
+    const cnt = data.types[t] || 0;
+    const pct = total ? Math.round(cnt / total * 100) : 0;
+    const barW = maxCount ? Math.round(cnt / maxCount * 100) : 0;
+    const col = ROOM_COLORS[allTypes.indexOf(t) % ROOM_COLORS.length];
+    distHtml += `<div class="dist-row">
+      <span class="dist-label">${t}</span>
+      <div class="dist-bar-wrap"><div class="dist-bar" style="width:${barW}%;background:${col}"></div></div>
+      <span class="dist-count">${cnt}명 (${pct}%)</span>
+    </div>`;
+  }
+
+  // 축별 요약
+  let axesHtml = '<div style="margin-top:14px;font-size:13px;font-weight:600;color:#6E6875;line-height:1.8">';
+  for (const [axis, pos, neg] of [['EI','E','I'],['SN','S','N'],['TF','T','F'],['JP','J','P']]) {
+    const a = data.axes?.[axis];
+    if (a) axesHtml += `<div><b>${axis}</b>: ${pos} ${a.ratio}% vs ${neg} ${100 - a.ratio}%</div>`;
+  }
+  axesHtml += '</div>';
+
+  let statsHtml = '';
+  if (data.most_common) statsHtml += `<p style="font-size:13px;font-weight:700;color:var(--purple);margin-top:10px">가장 많은 타입: ${data.most_common} (${data.types[data.most_common]}명)</p>`;
+  if (data.one_liner) statsHtml += `<p style="font-size:12px;color:#8A8590;margin-top:4px">${data.one_liner}</p>`;
+
+  $('#roomDist').innerHTML = distHtml + axesHtml + statsHtml;
+}
+
+function renderRoomPick(roomId, data){
+  const grid = $('#roomTypeGrid');
+  grid.innerHTML = Object.keys(TYPES).sort().map(t =>
+    `<button class="room-pick-btn" data-type="${t}">${t}</button>`
+  ).join('');
+
+  grid.addEventListener('click', async e => {
+    const btn = e.target.closest('.room-pick-btn');
+    if (!btn) return;
+    const type = btn.dataset.type;
+    grid.querySelectorAll('.room-pick-btn').forEach(b => b.classList.remove('sel'));
+    btn.classList.add('sel');
+
+    const participantId = getOrCreateParticipantId();
+    try {
+      const res = await fetch(`/api/rooms/${roomId}/join`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ participant_id: participantId, mbti_type: type }),
+      });
+      if (res.ok) {
+        const result = await res.json();
+        once('room_join_evt', 'room_join', { room_id: roomId, mbti_type: type, participant_count: result.participant_count });
+        toast(`${type}으로 참여했어! (${result.participant_count}명)`);
+        // 분포 새로고침
+        const fresh = await fetch(`/api/rooms/${roomId}`).then(r => r.ok ? r.json() : null);
+        if (fresh) renderRoomDist(fresh);
+        // 공유 버튼 표시
+        $('#roomShare').hidden = false;
+        $('#roomShare').addEventListener('click', () => {
+          once('room_share_click_evt', 'room_share_click', { room_id: roomId });
+          if (navigator.share){
+            navigator.share({ title:'우리 단톡방 MBTI 분포', text:'단톡방 MBTI 분포를 확인해보세요!', url: location.href });
+          } else {
+            navigator.clipboard.writeText(location.href);
+            toast('링크 복사했어!');
+          }
+        }, { once: true });
+      }
+    } catch {}
+  });
+}
+
+// /room/:id 딥링크 — 방 화면 직접 렌더
+if (window.__ROOM_ID__){
+  initRoom();
+  show('#scr-room');
+}
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68b1895c95564f5',t:'MTc5NzA2MTM4NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68b1895c95564f5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
